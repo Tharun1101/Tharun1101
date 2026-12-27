@@ -19,18 +19,18 @@ Software Engineer at **Cognizant** (~5 years) moving into **Applied AI / ML Engi
 | Project | What it does | Stack |
 |---|---|---|
 | **Enterprise GenAI Knowledge Assistant** | Contextual search, summarization and document retrieval over enterprise data in BigQuery | Python, Gemini APIs, BigQuery, GCP |
-| **Semantic Fashion Search** | Natural-language product discovery using image and text embeddings | Python, TensorFlow, ChromaDB, GPT-3.5 |
-| **Credit Card Fraud Detection** | End-to-end pipeline for heavily imbalanced data, judged on PR-AUC, ROC-AUC and F1 rather than accuracy | Scikit-learn, XGBoost, Random Forest, SMOTE |
-| **Gesture Recognition** | Video gesture classifier comparing Conv3D against Conv2D + LSTM/GRU | TensorFlow, Keras, OpenCV |
-| **Lead Scoring Case Study** | Conversion model with threshold tuning for sales prioritisation | Logistic Regression, Scikit-learn |
-| **Credit Card EDA** | Customer segmentation and default-risk analysis | Pandas, Seaborn, Matplotlib |
-| **RSVP Movies SQL Analysis** | Multi-table analytics with CTEs and window functions | MySQL |
+| **Semantic Fashion Search** | Built natural-language product search by storing text embeddings in ChromaDB, re-ranking results with a cross-encoder and answering with GPT-3.5. | Python, ChromaDB, Cross-encoder, GPT-3.5 |
+| **Credit Card Fraud Detection** | Reached 0.98 ROC-AUC on a held-out set of 56,961 transactions by training XGBoost on randomly oversampled fraud cases (team of four). | Scikit-learn, XGBoost, Random Forest, SMOTE |
+| **Gesture Recognition** | Reached 85% validation accuracy across five gestures by training a CNN-LSTM with about 1.66 million parameters. | TensorFlow, Keras, OpenCV |
+| **Lead Scoring Case Study** | Reached about 73% precision and 76% recall by building a logistic regression model and tuning its cutoff to 0.41 (team of three). | Logistic Regression, Scikit-learn |
+| **Credit Card EDA** | Analysed loan applicant data for default-risk patterns using pandas and Seaborn. | Pandas, Seaborn, Matplotlib |
+| **RSVP Movies SQL Analysis** | Turned IMDB data into production recommendations using SQL queries with window functions. | MySQL |
 
 Most of these live in [Data_Science_AI_Projects](https://github.com/Tharun1101/Data_Science_AI_Projects).
 
 ## At work
 
-At Cognizant I built the internal tooling used by **10+ teams**: Python and Apps Script automations, AppSheet apps, Chrome extensions and Looker Studio reporting on GCP, plus Gemini-powered apps for document search and summarization. I received a client appreciation award for the Google P3 Investment project.
+At Cognizant I built the internal tooling used by **10+ teams**: Python and Apps Script automations, AppSheet apps, Chrome extensions and Looker Studio reporting on GCP, plus Gemini-powered apps for document search and summarization. I received a client appreciation award.
 
 ## Toolbox
 
@@ -63,12 +63,5 @@ At Cognizant I built the internal tooling used by **10+ teams**: Python and Apps
 - **B.Tech ECE**, Lovely Professional University (2017 – 2021)
 - Finalist, **Tata Crucible Hackathon** (AI-enabled smart helmet for road safety)
 - Certifications: GenAI Intermediate Voyager, Prompt Engineering, GitHub Copilot AI Companion
-
-## GitHub activity
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Tharun1101&show_icons=true&hide_border=true&theme=transparent&title_color=2563eb&icon_color=2563eb" alt="GitHub stats" height="160" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tharun1101&layout=compact&hide_border=true&theme=transparent&title_color=2563eb" alt="Top languages" height="160" />
-</p>
 
 <sub>Open to Applied AI / ML Engineering roles. Reach me on [LinkedIn](https://www.linkedin.com/in/ssaitharun-yeluri).</sub>
