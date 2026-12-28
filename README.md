@@ -6,7 +6,7 @@
 
 </div>
 
-Software Engineer at **Cognizant** (~5 years), moving into **Cloud / AI Engineering**, and a **Claude Certified Architect - Professional**. I work with Python, SQL and Google Cloud to make business data searchable, reportable and automated, and I hold an **M.Sc. in Data Science (Explainable AI)** from Liverpool John Moores University.
+Software Engineer at **Cognizant** with ~5 years of experience, focused on **Cloud and AI engineering**. I build automations and Gemini-powered applications with Python, SQL and Google Cloud. **Claude Certified Architect - Professional**, with an M.Sc. in Data Science from Liverpool John Moores University.
 
 ## Featured projects
 
@@ -81,7 +81,7 @@ More coursework, including lead scoring, EDA and SQL analysis, is in [Data_Scien
 
 ## Education
 
-- **M.Sc. Data Science**, Liverpool John Moores University (2025 to 2026), specializing in Explainable AI
+- **M.Sc. Data Science**, Liverpool John Moores University (2025 to 2026)
 - **Executive PG Diploma in Data Science and AI**, IIIT Bangalore (2024 to 2025)
 - **B.Tech, Electronics and Communication**, Lovely Professional University (2017 to 2021)
 
