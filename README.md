@@ -12,6 +12,7 @@ Software Engineer at **Cognizant** (~5 years), moving into **Cloud / AI Engineer
 
 | Project | Result | Stack |
 |---|---|---|
+| **Hybrid News Recommender** (M.Sc. thesis, code not public) | Built a recommender that combines graph neural networks, contrastive learning and an attention-based BiLSTM, with a clustering step to diversify suggestions. | PyTorch, PyTorch Geometric, scikit-learn |
 | [**Semantic Fashion Search**](https://github.com/Tharun1101/Data_Science_AI_Projects/tree/main/Fashion_Search_AI_Sai_Tharun) | Built natural-language product search by storing text embeddings in ChromaDB, re-ranking results with a cross-encoder and answering with GPT-3.5. | Python, ChromaDB, OpenAI |
 | [**Credit Card Fraud Detection**](https://github.com/Tharun1101/Data_Science_AI_Projects/tree/main/Capstone%20-%20Credit%20Card%20Fraud%20Detection) | Reached 0.98 ROC-AUC on a held-out set of 56,961 transactions by training XGBoost on randomly oversampled fraud cases (team of four). | scikit-learn, XGBoost |
 | [**Gesture Recognition**](https://github.com/Tharun1101/Data_Science_AI_Projects/tree/main/Gesture_Recognition__DL__Sai_Tharun) | Reached 85% validation accuracy across five gestures by training a CNN-LSTM with about 1.66 million parameters. | TensorFlow, Keras |
@@ -22,7 +23,7 @@ More coursework, including lead scoring, EDA and SQL analysis, is in [Data_Scien
 
 - Built internal tooling used by **10+ teams**: Python and Apps Script automations, AppSheet apps, Chrome extensions and Looker Studio reporting on GCP.
 - Built Gemini-powered apps for document search and summarization.
-- Received a client appreciation award.
+- Automated work previously handled by an **11-person team**, who moved to higher-priority work, reducing delivery costs.
 
 ## Currently working on
 
@@ -32,7 +33,7 @@ More coursework, including lead scoring, EDA and SQL analysis, is in [Data_Scien
 
 **Languages:** Python, SQL, JavaScript
 **Cloud and data:** Google Cloud, BigQuery, Looker Studio
-**AI and ML:** Gemini, OpenAI, LangChain, ChromaDB, TensorFlow, Keras, scikit-learn, XGBoost
+**AI and ML:** Gemini, OpenAI, LangChain, ChromaDB, PyTorch, TensorFlow, Keras, scikit-learn, XGBoost
 **Tools:** Flask, Docker, Git
 
 ## Certifications
@@ -80,9 +81,14 @@ More coursework, including lead scoring, EDA and SQL analysis, is in [Data_Scien
 
 ## Education
 
-- **M.Sc. Data Science**, Liverpool John Moores University (2025 to 2026), specializing in Explainable AI, with a thesis on model interpretability using SHAP and LIME
-- **Executive PG Diploma in Data Science and AI**, IIIT Bangalore (2023 to 2024)
+- **M.Sc. Data Science**, Liverpool John Moores University (2025 to 2026), specializing in Explainable AI
+- **Executive PG Diploma in Data Science and AI**, IIIT Bangalore (2024 to 2025)
 - **B.Tech, Electronics and Communication**, Lovely Professional University (2017 to 2021)
+
+## Achievements
+
+- Recognised at work in 2024 and 2026 for **project contributions that made a difference to my team**
+- Received compliments from clients on project delivery
 - Finalist, **Tata Crucible Hackathon** (AI-enabled smart helmet for road safety)
 
 ## Contact
