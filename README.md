@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0f172a,100:2563eb&text=Sai%20Tharun%20Yeluri&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=Cloud%20and%20AI%20engineering&descAlignY=60&descSize=16" alt="Sai Tharun Yeluri - Cloud and AI engineering" width="100%" />
 
-[LinkedIn](https://www.linkedin.com/in/ssaitharun-yeluri) · [Email](mailto:yssaitharun11@outlook.com) · [All repositories](https://github.com/Tharun1101?tab=repositories)
+[Portfolio](https://script.google.com/macros/s/AKfycby9bha-5Hava2c-s5K28ACih7rDORHiZGYAf1qUgnDwzlqwnG1wTZi-XhPylcBx5WCPPQ/exec) · [LinkedIn](https://www.linkedin.com/in/ssaitharun-yeluri) · [Email](mailto:yssaitharun11@outlook.com) · [All repositories](https://github.com/Tharun1101?tab=repositories)
 
 </div>
 
